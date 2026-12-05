@@ -592,9 +592,20 @@ def test_home_has_five_content_tabs(tmp_path):
 
 
 def test_home_excludes_pins_but_all_page_aggregates_every_type(tmp_path, temp_bundles):
-    temp_bundles("answers", "_tab_answer", "TABTEST-ANSWER-MARKER", "2026-10-20")
-    temp_bundles("articles", "_tab_article", "TABTEST-ARTICLE-MARKER", "2026-10-19")
-    temp_bundles("pins", "_tab_pin", "TABTEST-PIN-MARKER", "2026-10-18")
+    today = dt.date.fromisoformat(recent_date())
+    temp_bundles("answers", "_tab_answer", "TABTEST-ANSWER-MARKER", today.isoformat())
+    temp_bundles(
+        "articles",
+        "_tab_article",
+        "TABTEST-ARTICLE-MARKER",
+        (today - dt.timedelta(days=1)).isoformat(),
+    )
+    temp_bundles(
+        "pins",
+        "_tab_pin",
+        "TABTEST-PIN-MARKER",
+        (today - dt.timedelta(days=2)).isoformat(),
+    )
     public = build_site(tmp_path)
 
     home = read_page(public)
