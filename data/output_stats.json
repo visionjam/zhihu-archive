@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-21T15:14:49+08:00",
+  "generated_at": "2026-12-05T13:09:42+08:00",
   "items": [
     {
       "comments": 0,
@@ -1646,7 +1646,7 @@
       "source": "zhihu",
       "title": "Zemax 入门教程（上）：基础篇",
       "url": "https://visionjam.github.io/zhihu-archive/articles/2089726674011215411/",
-      "votes": 12,
+      "votes": 15,
       "words": 4575
     },
     {
@@ -1662,7 +1662,7 @@
       "source": "zhihu",
       "title": "Zemax 入门教程（下）：实战篇——三组态变焦镜头",
       "url": "https://visionjam.github.io/zhihu-archive/articles/2089739625048945495/",
-      "votes": 18,
+      "votes": 20,
       "words": 5988
     },
     {
@@ -1790,7 +1790,7 @@
       "source": "zhihu",
       "title": "Android 优化体验指南（二）：系统设置与隐私",
       "url": "https://visionjam.github.io/zhihu-archive/articles/2097400534709834385/",
-      "votes": 0,
+      "votes": 1,
       "words": 4880
     },
     {
@@ -1998,8 +1998,88 @@
       "source": "zhihu",
       "title": "语音和文字：我的 ASR和TTS 使用记",
       "url": "https://visionjam.github.io/zhihu-archive/articles/2107490922191766455/",
-      "votes": 0,
+      "votes": 2,
       "words": 8987
+    },
+    {
+      "comments": 0,
+      "date": "2026-11-25",
+      "duplicate": false,
+      "id": "2108976266300887895",
+      "kind": "pins",
+      "lastmod": "2026-11-25",
+      "minutes": 1,
+      "rel_path": "/pins/2108976266300887895/",
+      "site_likes": 0,
+      "source": "zhihu",
+      "title": "既然提到了 LOL，那不得不说一嘴了和生活本身对线都挺艰苦的了，哪来那么多时间和",
+      "url": "https://visionjam.github.io/zhihu-archive/pins/2108976266300887895/",
+      "votes": 0,
+      "words": 137
+    },
+    {
+      "comments": 0,
+      "date": "2026-12-01",
+      "duplicate": false,
+      "id": "2111024259908883761",
+      "kind": "pins",
+      "lastmod": "2026-12-01",
+      "minutes": 1,
+      "rel_path": "/pins/2111024259908883761/",
+      "site_likes": 0,
+      "source": "zhihu",
+      "title": "把人当人把自己当普通人，也把别人当普通人",
+      "url": "https://visionjam.github.io/zhihu-archive/pins/2111024259908883761/",
+      "votes": 0,
+      "words": 20
+    },
+    {
+      "comments": 0,
+      "date": "2026-12-04",
+      "duplicate": false,
+      "id": "2112251033967764281",
+      "kind": "pins",
+      "lastmod": "2026-12-04",
+      "minutes": 1,
+      "rel_path": "/pins/2112251033967764281/",
+      "site_likes": 0,
+      "source": "zhihu",
+      "title": "耍起撒！",
+      "url": "https://visionjam.github.io/zhihu-archive/pins/2112251033967764281/",
+      "votes": 0,
+      "words": 4
+    },
+    {
+      "comments": 0,
+      "date": "2026-12-04",
+      "duplicate": false,
+      "id": "2112266434155959860",
+      "kind": "pins",
+      "lastmod": "2026-12-04",
+      "minutes": 1,
+      "rel_path": "/pins/2112266434155959860/",
+      "site_likes": 0,
+      "source": "zhihu",
+      "title": "这里我也推荐城市猎人不过老哥被封号了，回答也被删了不少。很多东西可能跟不上当今版",
+      "url": "https://visionjam.github.io/zhihu-archive/pins/2112266434155959860/",
+      "votes": 0,
+      "words": 63
+    },
+    {
+      "comments": 0,
+      "date": "2026-12-04",
+      "duplicate": false,
+      "id": "2112286689410535778",
+      "kind": "pins",
+      "lastmod": "2026-12-04",
+      "minutes": 1,
+      "rel_path": "/pins/2112286689410535778/",
+      "site_likes": 0,
+      "source": "zhihu",
+      "title": "依旧进化心理学",
+      "url": "https://visionjam.github.io/zhihu-archive/pins/2112286689410535778/",
+      "votes": 0,
+      "words": 7
     }
   ],
   "version": 1

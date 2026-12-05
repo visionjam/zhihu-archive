@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-11-21T07:14:49+00:00",
+  "generated_at": "2026-12-05T05:09:42+00:00",
   "totals": {
-    "items": 116,
-    "words": 57909,
-    "votes": 99,
+    "items": 121,
+    "words": 58140,
+    "votes": 107,
     "comments": 48,
     "by_kind": {
       "answers": 16,
       "articles": 9,
-      "pins": 91
+      "pins": 96
     }
   },
   "items": {
@@ -241,7 +241,7 @@
       "rel_path": "/articles/2089726674011215411/",
       "created": "2026-10-03",
       "deleted": false,
-      "voteup_count": 12,
+      "voteup_count": 15,
       "comment_count": 0,
       "word_count": 4575,
       "reading_minutes": 12
@@ -254,7 +254,7 @@
       "rel_path": "/articles/2089739625048945495/",
       "created": "2026-10-03",
       "deleted": false,
-      "voteup_count": 18,
+      "voteup_count": 20,
       "comment_count": 0,
       "word_count": 5988,
       "reading_minutes": 15
@@ -280,7 +280,7 @@
       "rel_path": "/articles/2097400534709834385/",
       "created": "2026-10-24",
       "deleted": false,
-      "voteup_count": 0,
+      "voteup_count": 1,
       "comment_count": 0,
       "word_count": 4880,
       "reading_minutes": 13
@@ -332,7 +332,7 @@
       "rel_path": "/articles/2107490922191766455/",
       "created": "2026-11-21",
       "deleted": false,
-      "voteup_count": 0,
+      "voteup_count": 2,
       "comment_count": 0,
       "word_count": 8987,
       "reading_minutes": 23
@@ -1518,6 +1518,71 @@
       "voteup_count": 0,
       "comment_count": 0,
       "word_count": 214,
+      "reading_minutes": 1
+    },
+    "pins:2108976266300887895": {
+      "kind": "pins",
+      "id": "2108976266300887895",
+      "title": "既然提到了 LOL，那不得不说一嘴了和生活本身对线都挺艰苦的了，哪来那么多时间和",
+      "url": "https://www.zhihu.com/pin/2108976266300887895",
+      "rel_path": "/pins/2108976266300887895/",
+      "created": "2026-11-25",
+      "deleted": false,
+      "voteup_count": 0,
+      "comment_count": 0,
+      "word_count": 137,
+      "reading_minutes": 1
+    },
+    "pins:2111024259908883761": {
+      "kind": "pins",
+      "id": "2111024259908883761",
+      "title": "把人当人把自己当普通人，也把别人当普通人",
+      "url": "https://www.zhihu.com/pin/2111024259908883761",
+      "rel_path": "/pins/2111024259908883761/",
+      "created": "2026-12-01",
+      "deleted": false,
+      "voteup_count": 0,
+      "comment_count": 0,
+      "word_count": 20,
+      "reading_minutes": 1
+    },
+    "pins:2112251033967764281": {
+      "kind": "pins",
+      "id": "2112251033967764281",
+      "title": "耍起撒！",
+      "url": "https://www.zhihu.com/pin/2112251033967764281",
+      "rel_path": "/pins/2112251033967764281/",
+      "created": "2026-12-04",
+      "deleted": false,
+      "voteup_count": 0,
+      "comment_count": 0,
+      "word_count": 4,
+      "reading_minutes": 1
+    },
+    "pins:2112266434155959860": {
+      "kind": "pins",
+      "id": "2112266434155959860",
+      "title": "这里我也推荐城市猎人不过老哥被封号了，回答也被删了不少。很多东西可能跟不上当今版",
+      "url": "https://www.zhihu.com/pin/2112266434155959860",
+      "rel_path": "/pins/2112266434155959860/",
+      "created": "2026-12-04",
+      "deleted": false,
+      "voteup_count": 0,
+      "comment_count": 0,
+      "word_count": 63,
+      "reading_minutes": 1
+    },
+    "pins:2112286689410535778": {
+      "kind": "pins",
+      "id": "2112286689410535778",
+      "title": "依旧进化心理学",
+      "url": "https://www.zhihu.com/pin/2112286689410535778",
+      "rel_path": "/pins/2112286689410535778/",
+      "created": "2026-12-04",
+      "deleted": false,
+      "voteup_count": 0,
+      "comment_count": 0,
+      "word_count": 7,
       "reading_minutes": 1
     }
   }
